@@ -11,8 +11,8 @@ export const chunks: Chunk[] = [
   {
     id: 'inveneo',
     title: 'Inveneo — Senior Backend & Technical Lead',
-    source: 'CV · Experience · 2025–2026',
-    text: 'From August 2025 Hamza led backend engineering and business logic for Vially and IA Labs at Inveneo, a role he has since left, and he now works independently as a freelancer. He structured Node.js services and AWS serverless workflows for accessibility scanning, monitoring, reporting and analytics. He defined solution architecture, REST API contracts and data flows, and coordinated with frontend engineers. He planned sprints in Jira, reviewed technical implementation and supported defect triage and root-cause analysis.',
+    source: 'CV · Experience · 2025–Present',
+    text: 'Since August 2025 Hamza has been at Inveneo, where he led backend engineering and business logic for Vially and IA Labs. He also takes freelance work. He structured Node.js services and AWS serverless workflows for accessibility scanning, monitoring, reporting and analytics. He defined solution architecture, REST API contracts and data flows, and coordinated with frontend engineers. He planned sprints in Jira, reviewed technical implementation and supported defect triage and root-cause analysis.',
   },
   {
     id: 'stryve',

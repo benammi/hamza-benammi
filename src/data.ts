@@ -192,7 +192,7 @@ export const experience = [
   {
     company: 'Inveneo',
     role: 'AWS Engineer · Senior Backend & Technical Lead',
-    period: '2025 – 2026',
+    period: '2025 – Present',
     points: [
       'Led backend and business logic for Vially and IA Labs: Node.js services and AWS serverless workflows.',
       'Built the accessibility audit engine behind both products, plus a Bedrock RAG service that suggests remediation and code fixes.',

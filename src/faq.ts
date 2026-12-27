@@ -104,7 +104,7 @@ export const faqs: Faq[] = [
     id: 'current',
     q: 'Do you still work at Inveneo?',
     alts: ['current job', 'where do you work now', 'current employer', 'are you employed', 'what are you doing now', 'why did you leave'],
-    a: `I worked at Inveneo from August 2025 as Senior Backend and Technical Lead on Vially and IA Labs, and I have since left. I now work independently on freelance and personal AI and automation projects. If you want the story behind the move, ask me directly at ${MAIL}.`,
+    a: `Yes. I have been at Inveneo since August 2025 as Senior Backend and Technical Lead, on Vially and IA Labs. I also work on freelance and personal projects. You can ask me more at ${MAIL}.`,
     sources: ['inveneo', 'ai-venture'],
   },
   {
