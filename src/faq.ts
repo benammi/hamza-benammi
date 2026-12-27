@@ -90,7 +90,7 @@ export const faqs: Faq[] = [
     id: 'proof',
     q: 'Can I see examples or references of your work?',
     alts: ['show me your work', 'portfolio', 'case studies', 'references', 'past projects', 'proof of work', 'do you have a github', 'can you share code'],
-    a: `The Shipped work and What I'm building now sections describe my projects. Much of it is private or unreleased, so I describe it by what it does, and I am happy to walk through details on a call. My GitHub is github.com/benammi and my LinkedIn is linkedin.com/in/hamza-benammi.`,
+    a: `The Shipped work and Recent projects sections describe my projects. Much of it is private, so I describe it by what it does, and I am happy to walk through details on a call. My GitHub is github.com/benammi and my LinkedIn is linkedin.com/in/hamza-benammi.`,
     sources: ['audit-engine', 'contact'],
   },
   {
@@ -346,7 +346,7 @@ export const faqs: Faq[] = [
     id: 'mobile',
     q: 'Do you have mobile development experience?',
     alts: ['react native', 'expo', 'ios android apps', 'c# mobile', 'mobile app developer', 'flutter', 'xamarin'],
-    a: 'Yes, with React Native (Expo) and C#. I am building a fitness platform as a monorepo with a NestJS API, a Next.js web app and an Expo mobile app that share validation, types and a program-generation engine.',
+    a: 'Yes, with React Native (Expo) and C#. I built a fitness platform as a monorepo with a NestJS API, a Next.js web app and an Expo mobile app that share validation, types and a program-generation engine.',
     sources: ['mobile'],
   },
   {
@@ -360,7 +360,7 @@ export const faqs: Faq[] = [
     id: 'csharp',
     q: 'Do you know C# and .NET?',
     alts: ['dotnet', 'asp.net', '.net backend', 'c sharp'],
-    a: 'Yes. I am building a commercial law-firm SaaS with a C# and .NET API on PostgreSQL, a background worker and over 200 automated tests, and I worked with C# and ASP.NET earlier in my career.',
+    a: 'Yes. I built a commercial law-firm SaaS, now in production, with a C# and .NET API on PostgreSQL, a background worker and over 200 automated tests, and I worked with C# and ASP.NET earlier in my career.',
     sources: ['legal-saas', 'stack'],
   },
 
@@ -369,7 +369,7 @@ export const faqs: Faq[] = [
     id: 'building',
     q: 'What are you building right now?',
     alts: ['current projects', 'what are you working on', 'side projects', 'projects in progress', 'latest work', 'upcoming'],
-    a: 'An AI travel guide, a content optimization system on n8n, private AI assistants for service businesses, a commercial law-firm SaaS, exception-driven accounting and HR prototypes, a fitness platform with a mobile app, and a pharmacy document-verification platform. The "What I\'m building now" gallery has details.',
+    a: 'Ongoing: an AI travel guide that is in production and still improving, a content optimization system on n8n, and a pharmacy document-verification platform. Done: private AI assistants for service businesses, a commercial law-firm SaaS now in production, exception-driven accounting and HR platforms, and a fitness platform with a mobile app. The "Recent projects" gallery has details.',
     sources: ['travel-guide', 'n8n', 'ai-venture', 'legal-saas'],
   },
   {
@@ -388,7 +388,7 @@ export const faqs: Faq[] = [
   },
   {
     id: 'vertical',
-    q: 'Tell me about your accounting and HR prototypes',
+    q: 'Tell me about your accounting and HR platforms',
     alts: ['hr software', 'payroll', 'accounting software', 'exception driven', 'exception based ai', 'vertical saas'],
     a: 'They are exception-driven: AI completes routine work from approved rules and escalates only ambiguous or sensitive cases to a human. In the payroll story, safe attendance exceptions resolve automatically, ambiguous ones go to a person, and payroll needs human confirmation.',
     sources: ['vertical-saas'],

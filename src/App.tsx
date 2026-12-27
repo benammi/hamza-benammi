@@ -241,9 +241,9 @@ export default function App() {
         <section id="building">
           <header className="sec-head">
             <span>02</span>
-            <h2>What I'm building now</h2>
+            <h2>Recent projects</h2>
           </header>
-          <p className="sec-lead">Work in progress, described by what it does. Client and product names stay private until launch.</p>
+          <p className="sec-lead">Described by what they do. Client and product names stay private.</p>
           <div className="hpin">
             <div className="htrack">
               {building.map((b, i) => (

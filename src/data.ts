@@ -41,11 +41,11 @@ export type Building = {
   stack: string[]
 }
 
-// Unreleased work is described by what it does, not by client or product names.
+// Private work is described by what it does, not by client or product names.
 export const building: Building[] = [
   {
     name: 'AI travel guide',
-    status: 'In development · pilot deployed',
+    status: 'In production · still improving',
     blurb: 'An AI travel guide and trip planner that understands English, French, Arabic and Darija.',
     points: [
       'Natural-language search and day-by-day trip planning with budget, party size and transport estimates.',
@@ -56,7 +56,7 @@ export const building: Building[] = [
   },
   {
     name: 'Content optimization system',
-    status: 'In development · dry-run verified',
+    status: 'Ongoing · dry-run verified',
     blurb: 'A reusable, local-first n8n system that turns a company profile into researched, quality-checked, approved content.',
     points: [
       'Idea scoring, sourced research, article and per-platform social drafts, then automated QA and revision loops.',
@@ -67,7 +67,7 @@ export const building: Building[] = [
   },
   {
     name: 'Private AI for service businesses',
-    status: 'Freelance · AI operations',
+    status: 'Done · freelance',
     blurb: 'Private, source-cited knowledge assistants and workflow automation for teams drowning in email, documents and handoffs.',
     points: [
       'Find the costliest repetitive workflow first, then automate it with human approval where it matters.',
@@ -78,7 +78,7 @@ export const building: Building[] = [
   },
   {
     name: 'Commercial law-firm SaaS',
-    status: 'In development · private pilot',
+    status: 'In production',
     blurb: 'A platform for firms that manage companies\' commercial law: matters, hearings, deadlines and documents, with AI that helps build the case.',
     points: [
       'AI assistance for case building: organising facts and documents and drafting arguments, always reviewed by a lawyer.',
@@ -89,7 +89,7 @@ export const building: Building[] = [
   },
   {
     name: 'Exception-driven vertical SaaS',
-    status: 'Prototypes · accounting & HR',
+    status: 'Done · accounting & HR',
     blurb: 'Accounting and HR platforms where AI finishes routine work and escalates only the ambiguous cases.',
     points: [
       'A guided payroll story: safe exceptions resolved automatically, ambiguous ones routed to a human, confirmation required before payroll.',
@@ -99,7 +99,7 @@ export const building: Building[] = [
   },
   {
     name: 'Fitness platform · web + mobile',
-    status: 'In development',
+    status: 'Done',
     blurb: 'A coach-and-athlete platform with a shared domain layer across API, web and a native-feeling mobile app.',
     points: [
       'NestJS API, Next.js web and an Expo React Native app in one pnpm / Turborepo monorepo.',
@@ -109,7 +109,7 @@ export const building: Building[] = [
   },
   {
     name: 'Pharmacy document verification',
-    status: 'Private project',
+    status: 'Ongoing · private',
     blurb: 'A platform for pharmacies that checks whether the required documents exist, and flags what is missing.',
     points: [
       'Automated presence checks replace manual document hunting.',

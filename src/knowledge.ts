@@ -113,13 +113,13 @@ export const chunks: Chunk[] = [
   {
     id: 'travel-guide',
     title: 'AI travel guide',
-    source: 'Projects · In development',
-    text: 'Hamza is building an AI travel guide and trip planner. It understands English, French, Arabic and Darija. Users search in natural language and get day-by-day trip plans with budget, party size and transport estimates. A data pipeline collects places from open data into PostGIS, deduplicates and validates them, and the AI proposes while sources decide, so it never invents places or prices. The API is a hexagonal Node.js service with hybrid keyword and vector retrieval and local Ollama models.',
+    source: 'Projects · In production',
+    text: 'Hamza built an AI travel guide and trip planner. It is in production and he keeps improving it. It understands English, French, Arabic and Darija. Users search in natural language and get day-by-day trip plans with budget, party size and transport estimates. A data pipeline collects places from open data into PostGIS, deduplicates and validates them, and the AI proposes while sources decide, so it never invents places or prices. The API is a hexagonal Node.js service with hybrid keyword and vector retrieval and local Ollama models.',
   },
   {
     id: 'n8n',
     title: 'Content optimization system on n8n',
-    source: 'Projects · In development',
+    source: 'Projects · Ongoing',
     text: 'Hamza is building a reusable local-first content optimization system on n8n. It scores content ideas, researches them with recorded sources, writes an article and platform-specific social posts, runs automated quality checks and revision loops, and requires human approval before anything is published. Approved output is stored as immutable versioned artifacts with hashes. It runs in Docker with 13 exported workflows and a fail-closed dry-run mode. This is workflow automation with a human in the loop.',
   },
   {
@@ -143,20 +143,20 @@ export const chunks: Chunk[] = [
   {
     id: 'legal-saas',
     title: 'Commercial law-firm SaaS',
-    source: 'Projects · In development',
-    text: 'Hamza is building a SaaS platform for firms that manage companies\' commercial law, covering matters, hearings, deadlines and documents. It includes AI that helps build the case by organising facts and documents and drafting arguments, always reviewed by a lawyer. The backend uses C# and .NET with PostgreSQL, a background worker monitors court calendars, and the live app uses Next.js. It has role-based access, audit trails, backup and restore verification, and over 200 automated tests.',
+    source: 'Projects · In production',
+    text: 'Hamza built a SaaS platform, now in production, for firms that manage companies\' commercial law, covering matters, hearings, deadlines and documents. It includes AI that helps build the case by organising facts and documents and drafting arguments, always reviewed by a lawyer. The backend uses C# and .NET with PostgreSQL, a background worker monitors court calendars, and the live app uses Next.js. It has role-based access, audit trails, backup and restore verification, and over 200 automated tests.',
   },
   {
     id: 'vertical-saas',
-    title: 'Accounting & HR SaaS prototypes',
-    source: 'Projects · Prototypes',
-    text: 'Hamza has prototyped accounting and HR SaaS platforms built on exception-driven AI. Routine work completes automatically from approved rules, while ambiguous or sensitive decisions are escalated to a human. The guided payroll demo resolves safe attendance exceptions automatically and requires human confirmation before payroll. They use Next.js, TypeScript and Tailwind.',
+    title: 'Accounting & HR SaaS',
+    source: 'Projects · Done',
+    text: 'Hamza has built accounting and HR SaaS platforms built on exception-driven AI. Routine work completes automatically from approved rules, while ambiguous or sensitive decisions are escalated to a human. The guided payroll flow resolves safe attendance exceptions automatically and requires human confirmation before payroll. They use Next.js, TypeScript and Tailwind.',
   },
   {
     id: 'mobile',
     title: 'Mobile development',
     source: 'Projects & Skills',
-    text: 'Hamza has mobile development experience with React Native (Expo) and C#. He is building a fitness platform for coaches and athletes as a pnpm and Turborepo monorepo with a NestJS API, a Next.js web app and an Expo React Native mobile app, sharing validation, types and a program-generation engine. He also works with C# and .NET on backend services.',
+    text: 'Hamza has mobile development experience with React Native (Expo) and C#. He built a fitness platform for coaches and athletes as a pnpm and Turborepo monorepo with a NestJS API, a Next.js web app and an Expo React Native mobile app, sharing validation, types and a program-generation engine. He also works with C# and .NET on backend services.',
   },
   {
     id: 'ai-remediation',
