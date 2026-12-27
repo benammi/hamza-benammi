@@ -216,7 +216,7 @@ export const experience = [
     company: 'Freelance',
     role: 'Python data automation',
     period: '2022',
-    points: ['Python desktop app that automated web data collection, cleaning and export for a vehicle-pricing site, replacing a manual process.'],
+    points: ['Python desktop app that collected and cleaned rental real estate data from competitor websites, replacing a manual process.'],
   },
   {
     company: 'Profonde Solution',

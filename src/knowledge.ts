@@ -54,7 +54,7 @@ export const chunks: Chunk[] = [
     id: 'automation',
     title: 'Automation & data pipelines',
     source: 'CV · Freelance 2022',
-    text: 'As a freelancer in 2022 Hamza delivered a Python desktop application that automated web data collection, cleaned and normalised the extracted information and transformed it into structured data for a vehicle-pricing website. It replaced a manual data-preparation process with a reusable tool covering desktop UI, scraping automation, validation and export.',
+    text: 'As a freelancer in 2022 Hamza delivered a Python desktop application that automated web data collection, cleaned and normalised the extracted information and transformed it into structured rental real estate data from competitor websites. It replaced a manual data-preparation process with a reusable tool covering desktop UI, scraping automation, validation and export.',
   },
   {
     id: 'aws',
